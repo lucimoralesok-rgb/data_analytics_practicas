@@ -1,0 +1,4 @@
+USE Clase_SQL;
+GO
+
+SELECT * FROM Alumnos;
